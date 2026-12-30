@@ -1,25 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-       <loc>https://sodamenc.kr/</loc>
-       <lastmod>2026-10-29T06:20:58+00:00</lastmod>
-       <priority>1.0000</priority>
+    <loc>https://sodamenc.kr/</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-       <loc>https://sodamenc.kr/service-audit.html</loc>
-       <lastmod>2026-10-29T06:20:58+00:00</lastmod>
-       <priority>0.8000</priority>
+    <loc>https://sodamenc.kr/company.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-       <loc>https://sodamenc.kr/privacy-policy.html</loc>
-       <lastmod>2026-10-29T06:20:58+00:00</lastmod>
-       <priority>0.8000</priority>
+    <loc>https://sodamenc.kr/solutions.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-       <loc>https://sodamenc.kr/index.html</loc>
-       <lastmod>2026-10-29T06:20:58+00:00</lastmod>
-       <priority>0.6400</priority>
+    <loc>https://sodamenc.kr/business.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://sodamenc.kr/service-audit.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://sodamenc.kr/privacy-policy.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
 </urlset>

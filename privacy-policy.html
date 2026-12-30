@@ -1,103 +1,428 @@
 <!DOCTYPE html>
-<html lang="ko" class="scroll-smooth">
+<html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>개인정보처리방침 | 소담이엔씨(주)</title>
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-    <link rel="icon" type="image/svg+xml" sizes="32x32" href="favicon.svg">
-    <link rel="icon" type="image/svg+xml" sizes="16x16" href="favicon.svg">
-    <link rel="manifest" href="site.webmanifest">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        primary: '#1E3A8A',
-                        secondary: '#3B82F6',
-                        darkSlate: '#0F172A',
-                        coolGray: '#F8FAFC',
-                    },
-                    fontFamily: {
-                        sans: ['"Noto Sans KR"', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        body {
-            font-family: "Noto Sans KR", sans-serif;
-            color: #0F172A;
-            background: #ffffff;
-            line-height: 1.75;
-            overflow-x: hidden;
-        }
-        ::selection {
-            background-color: #3B82F6;
-            color: white;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>개인정보처리방침 | 소담이엔씨 주식회사</title>
+  <meta name="description" content="소담이엔씨 주식회사 홈페이지의 개인정보처리방침입니다.">
+  <link rel="canonical" href="https://sodamenc.kr/privacy-policy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="개인정보처리방침 | 소담이엔씨 주식회사">
+  <meta property="og:description" content="소담이엔씨 주식회사 홈페이지의 개인정보처리방침입니다.">
+  <meta property="og:url" content="https://sodamenc.kr/privacy-policy.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
 </head>
-<body class="bg-white selection:bg-[#3B82F6]/30 selection:text-white">
-    <header class="bg-white border-b border-slate-200">
-        <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-5 flex items-center justify-between">
-            <a href="index.html" class="flex items-center space-x-3">
-                <img src="ic_sodam.png" alt="소담이엔씨 로고" class="w-10 h-10 object-contain">
-                <div>
-                    <p class="text-xl font-extrabold text-[#1E3A8A]">소담이엔씨(주)</p>
-                    <p class="text-xs font-bold text-[#3B82F6] uppercase tracking-wider">SODAMENC</p>
-                </div>
-            </a>
-            <a href="index.html" class="text-sm font-semibold text-[#1E3A8A] hover:text-[#3B82F6] transition-colors">메인페이지로 이동</a>
-        </div>
+<body>
+<div class="site-shell" id="site-top">
+<header class="sd-header">
+      <div class="sd-container sd-header-inner">
+        <a href="index.html" class="sd-brand" aria-label="소담이엔씨 주식회사 홈으로 이동">
+          <img src="assets/img/icon-1-hdr.svg" class="brand-svg" alt="">
+          <span class="sd-brand-text">
+            <span class="sd-brand-name">소담이엔씨 주식회사</span>
+            <span class="sd-brand-en">SODAM E&amp;C</span>
+          </span>
+        </a>
+
+        <nav class="sd-nav" aria-label="주요 메뉴">
+          <a href="company.html" class="sd-nav-link">회사 소개</a>
+          <a href="solutions.html" class="sd-nav-link">솔루션</a>
+          <a href="business.html" class="sd-nav-link">주요 사업</a>
+          <button type="button" class="sd-nav-cta" data-open-inquiry="일반 사업 · 도입 문의">문의하기</button>
+        </nav>
+
+        <button type="button" class="sd-menu-btn" id="mobile-menu-toggle" aria-label="메뉴 열기" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="sd-mobile-drawer" id="mobile-drawer">
+        <a href="index.html" class="sd-nav-link">메인</a>
+        <a href="company.html" class="sd-nav-link">회사 소개 · 연혁</a>
+        <a href="solutions.html" class="sd-nav-link">솔루션</a>
+        <a href="business.html" class="sd-nav-link">주요 사업</a>
+        <button type="button" class="sd-nav-cta" data-open-inquiry="일반 사업 · 도입 문의">문의하기</button>
+      </div>
     </header>
 
-    <main class="max-w-5xl mx-auto px-6 sm:px-8 lg:px-12 py-20">
-        <div class="space-y-8">
-            <div class="space-y-3 text-center">
-                <p class="text-sm font-semibold tracking-widest text-[#3B82F6] uppercase">Privacy Policy</p>
-                <h1 class="text-3xl md:text-4xl font-extrabold text-[#0F172A]">개인정보처리방침</h1>
-                <p class="text-base text-slate-600">소담이엔씨(주)는 이용자의 개인정보 보호를 최우선으로 생각하며, 관련 법령 및 내부 정책에 따라 개인정보를 안전하게 처리합니다.</p>
+    <main>
+<div class="sd-page is-active" id="page-privacy">
+        <section class="sub-hero">
+          <div class="sd-container">
+            <div class="breadcrumb">
+              <a href="index.html">홈</a>
+              <span>›</span>
+              <span>개인정보처리방침</span>
+            </div>
+            <h1>개인정보 처리방침</h1>
+            <p>「개인정보 보호법」 제30조 및 개인정보보호위원회 「개인정보 처리방침 작성지침」에 따라 수립·공개합니다.</p>
+          </div>
+        </section>
+
+        <section class="sd-section">
+          <div class="sd-container">
+            <div class="pv-intro-box">
+              <strong>소담이엔씨 주식회사</strong>(이하 “회사”)는 정보주체의 자유와 권리 보호를 위해 「개인정보 보호법」 및 관계 법령이 정한 바를 준수하여 적법하게 개인정보를 처리하고 안전하게 관리하고 있습니다. 이에 「개인정보 보호법」 제30조에 따라 정보주체에게 개인정보의 처리와 보호에 관한 절차 및 기준을 안내하고, 이와 관련한 고충을 신속하고 원활하게 처리할 수 있도록 다음과 같이 개인정보 처리방침을 수립·공개합니다.
             </div>
 
-            <section class="bg-[#F8FAFC] border border-slate-200 rounded-3xl p-8 shadow-sm">
-                <h2 class="text-xl font-bold text-[#0F172A] mb-4">1. 수집하는 개인정보 항목</h2>
-                <p class="text-sm text-slate-600 leading-relaxed">소담이엔씨(주)는 본 웹사이트에서 이용자의 개인정보를 수집하지 않습니다.</p>
-            </section>
+            <div class="sd-sec-head" style="margin-bottom:18px;">
+              <p class="sd-eyebrow">Privacy Labeling Summary</p>
+              <h2 style="font-size:22px;">주요 개인정보 처리 표시 (라벨링)</h2>
+              <p style="font-size:13.5px;">각 표시를 선택하면 해당 세부 조항으로 바로 이동합니다.</p>
+            </div>
+            <div class="pv-label-grid" aria-label="주요 개인정보 처리 표시">
+              <button type="button" class="pv-label-card" data-pv-scroll="pv-1">
+                <span class="pv-label-icon is-green" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>
+                  </svg>
+                </span>
+                <span>
+                  <strong>직접 수집 없음</strong>
+                  <span>정적 누리집으로 회원가입·온라인 입력 수집 미실시</span>
+                  <span class="pv-label-jump">제1조 보기 →</span>
+                </span>
+              </button>
 
-            <section class="bg-[#F8FAFC] border border-slate-200 rounded-3xl p-8 shadow-sm">
-                <h2 class="text-xl font-bold text-[#0F172A] mb-4">2. 개인정보의 수집 및 이용 목적</h2>
-                <p class="text-sm text-slate-600 leading-relaxed">본 웹사이트에서는 개인정보를 수집하지 않으므로 수집 및 이용 목적이 없습니다.</p>
-            </section>
+              <button type="button" class="pv-label-card" data-pv-scroll="pv-1">
+                <span class="pv-label-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                  </svg>
+                </span>
+                <span>
+                  <strong>문의 응대 처리</strong>
+                  <span>이메일·전화 자발 문의 시 최소한의 정보만 처리</span>
+                  <span class="pv-label-jump">제1조 보기 →</span>
+                </span>
+              </button>
 
-            <section class="bg-[#F8FAFC] border border-slate-200 rounded-3xl p-8 shadow-sm">
-                <h2 class="text-xl font-bold text-[#0F172A] mb-4">3. 개인정보 보유 및 이용 기간</h2>
-                <p class="text-sm text-slate-600 leading-relaxed">개인정보를 수집하지 않으므로 보유 및 이용 기간도 적용되지 않습니다.</p>
-            </section>
+              <button type="button" class="pv-label-card" data-pv-scroll="pv-3">
+                <span class="pv-label-icon is-cyan" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/>
+                  </svg>
+                </span>
+                <span>
+                  <strong>제3자 제공·위탁 없음</strong>
+                  <span>법정 예외 외 외부 제공 및 처리 업무 위탁 없음</span>
+                  <span class="pv-label-jump">제3·4조 보기 →</span>
+                </span>
+              </button>
 
-            <section class="bg-[#F8FAFC] border border-slate-200 rounded-3xl p-8 shadow-sm">
-                <h2 class="text-xl font-bold text-[#0F172A] mb-4">4. 개인정보 보호를 위한 조치</h2>
-                <p class="text-sm text-slate-600 leading-relaxed">기술적, 관리적 보호조치를 통해 개인정보의 무단 접근, 분실, 훼손을 방지합니다.</p>
-            </section>
+              <button type="button" class="pv-label-card" data-pv-scroll="pv-6">
+                <span class="pv-label-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"/><path d="M8.5 8.5v.01"/><path d="M16 15.5v.01"/><path d="M12 12v.01"/>
+                  </svg>
+                </span>
+                <span>
+                  <strong>쿠키·행태정보 미수집</strong>
+                  <span>자체 쿠키·광고 추적·행태정보 수집 도구 미운영</span>
+                  <span class="pv-label-jump">제6조 보기 →</span>
+                </span>
+              </button>
 
-            <section class="bg-[#F8FAFC] border border-slate-200 rounded-3xl p-8 shadow-sm">
-                <h2 class="text-xl font-bold text-[#0F172A] mb-4">5. 개인정보 문의</h2>
-                <p class="text-sm text-slate-600 leading-relaxed">개인정보 처리방침에 대한 문의는 <a href="mailto:sodam@sodamenc.kr" class="text-[#1E3A8A] font-semibold">sodam@sodamenc.kr</a>로 연락주시기 바랍니다.</p>
-            </section>
-        </div>
+              <button type="button" class="pv-label-card" data-pv-scroll="pv-8">
+                <span class="pv-label-icon is-cyan" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 1 0-16 0"/>
+                  </svg>
+                </span>
+                <span>
+                  <strong>개인정보 보호책임자</strong>
+                  <span>류경숙 대표이사 · sodam@sodamenc.kr</span>
+                  <span class="pv-label-jump">제8조 보기 →</span>
+                </span>
+              </button>
+
+              <button type="button" class="pv-label-card" data-pv-scroll="pv-9">
+                <span class="pv-label-icon is-green" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </span>
+                <span>
+                  <strong>권익침해 구제기관</strong>
+                  <span>분쟁조정 1833-6972 · 침해신고 118</span>
+                  <span class="pv-label-jump">제9조 보기 →</span>
+                </span>
+              </button>
+            </div>
+
+            <nav class="pv-toc" aria-label="개인정보 처리방침 목차">
+              <h2>목차</h2>
+              <ol class="pv-toc-list">
+                <li><button type="button" class="pv-toc-btn" data-pv-scroll="pv-1"><span class="pv-toc-num">제1조</span>개인정보의 처리 목적, 처리 항목 및 보유 기간</button></li>
+                <li><button type="button" class="pv-toc-btn" data-pv-scroll="pv-2"><span class="pv-toc-num">제2조</span>개인정보의 파기 절차 및 방법</button></li>
+                <li><button type="button" class="pv-toc-btn" data-pv-scroll="pv-3"><span class="pv-toc-num">제3조</span>개인정보의 제3자 제공</button></li>
+                <li><button type="button" class="pv-toc-btn" data-pv-scroll="pv-4"><span class="pv-toc-num">제4조</span>개인정보 처리업무의 위탁</button></li>
+                <li><button type="button" class="pv-toc-btn" data-pv-scroll="pv-5"><span class="pv-toc-num">제5조</span>개인정보의 안전성 확보 조치</button></li>
+                <li><button type="button" class="pv-toc-btn" data-pv-scroll="pv-6"><span class="pv-toc-num">제6조</span>개인정보 자동 수집 장치의 설치·운영 및 거부</button></li>
+                <li><button type="button" class="pv-toc-btn" data-pv-scroll="pv-7"><span class="pv-toc-num">제7조</span>정보주체와 법정대리인의 권리·의무 및 행사 방법</button></li>
+                <li><button type="button" class="pv-toc-btn" data-pv-scroll="pv-8"><span class="pv-toc-num">제8조</span>개인정보 보호책임자 및 담당 부서</button></li>
+                <li><button type="button" class="pv-toc-btn" data-pv-scroll="pv-9"><span class="pv-toc-num">제9조</span>권익침해 구제 방법</button></li>
+                <li><button type="button" class="pv-toc-btn" data-pv-scroll="pv-10"><span class="pv-toc-num">제10조</span>개인정보 처리방침의 변경</button></li>
+              </ol>
+            </nav>
+
+            <div class="pv-articles">
+              <article class="pv-article" id="pv-1">
+                <h3><span class="pv-art-tag">제1조</span>개인정보의 처리 목적, 처리 항목 및 보유 기간</h3>
+                <p>회사는 본 누리집(sodamenc.kr)을 별도 회원가입·게시판·온라인 입력 폼 없는 정적 웹사이트로 운영하며, 누리집 내에서 이용자의 개인정보를 직접 수집·저장하지 않습니다. 처리한 개인정보는 아래 목적 외의 용도로 이용하지 않으며, 목적이 변경되는 경우 「개인정보 보호법」 제18조에 따라 별도의 동의를 받는 등 필요한 조치를 이행합니다.</p>
+                <p>다만, 이용자가 이메일·전화·팩스로 사업·솔루션·채용 등을 자발적으로 문의하는 경우에 한하여 응대에 필요한 최소한의 개인정보를 아래와 같이 처리합니다.</p>
+                <div class="pv-table-wrap">
+                  <table class="pv-table">
+                    <thead>
+                      <tr>
+                        <th scope="col">구분</th>
+                        <th scope="col">처리 목적</th>
+                        <th scope="col">처리 항목</th>
+                        <th scope="col">보유·이용 기간</th>
+                        <th scope="col">법적 근거</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">홈페이지 열람</th>
+                        <td>정보 제공 및 서비스 안내</td>
+                        <td>직접 수집 항목 없음</td>
+                        <td>해당 없음</td>
+                        <td>해당 없음 (정적 웹사이트)</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">이메일·전화·FAX 자발 문의</th>
+                        <td>사업·솔루션 상담, 견적·소개서 안내 및 민원 회신</td>
+                        <td>성명, 소속, 연락처(전화·이메일·FAX), 문의 내용(자발 제공 범위)</td>
+                        <td>문의 처리 완료 시까지(단, 관계 법령에 보존 의무가 있는 경우 해당 기간)</td>
+                        <td>「개인정보 보호법」 제15조제1항 (정보주체 동의·계약 체결 및 이행 준비)</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="pv-note">회사는 민감정보 및 고유식별정보(주민등록번호, 여권번호, 운전면허번호 등)를 수집·처리하지 않습니다.</div>
+              </article>
+
+              <article class="pv-article" id="pv-2">
+                <h3><span class="pv-art-tag">제2조</span>개인정보의 파기 절차 및 방법</h3>
+                <p>회사는 개인정보 보유기간의 경과, 처리 목적 달성 등 개인정보가 불필요하게 되었을 때에는 지체 없이 해당 개인정보를 파기합니다. 다만 다른 법령에 따라 보존해야 하는 경우에는 해당 개인정보를 별도의 저장공간으로 옮기거나 보관 장소를 달리하여 보존합니다.</p>
+                <ul class="pv-list">
+                  <li><strong>파기 절차:</strong> 파기 사유가 발생한 개인정보를 선정하고, 개인정보 보호책임자의 승인을 받아 파기합니다.</li>
+                  <li><strong>파기 방법:</strong> 전자적 파일 형태의 정보는 기록을 재생할 수 없는 기술적 방법으로 삭제하며, 종이 문서는 분쇄기로 분쇄하거나 소각하여 파기합니다.</li>
+                </ul>
+              </article>
+
+              <article class="pv-article" id="pv-3">
+                <h3><span class="pv-art-tag">제3조</span>개인정보의 제3자 제공</h3>
+                <p>회사는 정보주체의 개인정보를 제3자에게 제공하지 않습니다. 다만, 정보주체의 별도 동의나 법률의 특별한 규정 등 「개인정보 보호법」 제17조 및 제18조에 해당하는 경우에 한하여 예외적으로 제공할 수 있습니다.</p>
+              </article>
+
+              <article class="pv-article" id="pv-4">
+                <h3><span class="pv-art-tag">제4조</span>개인정보 처리업무의 위탁</h3>
+                <p>회사는 현재 개인정보 처리업무를 외부에 위탁하고 있지 않습니다. 향후 원활한 업무 처리를 위해 위탁이 필요한 경우 「개인정보 보호법」 제26조에 따라 수탁자, 위탁 업무 내용, 재위탁 제한 및 관리·감독 사항 등을 문서에 명시하고 본 개인정보 처리방침을 통해 지체 없이 공개하겠습니다.</p>
+              </article>
+
+              <article class="pv-article" id="pv-5">
+                <h3><span class="pv-art-tag">제5조</span>개인정보의 안전성 확보 조치</h3>
+                <p>회사는 개인정보의 안전성 확보를 위하여 「개인정보 보호법」 제29조에 따라 다음과 같은 조치를 취하고 있습니다.</p>
+                <ul class="pv-list">
+                  <li><strong>관리적 조치:</strong> 내부관리계획 준수, 취급 인원 최소화 및 정기적 개인정보 보호 점검</li>
+                  <li><strong>기술적 조치:</strong> 업무용 계정 접근통제, HTTPS 암호화 통신 적용, 악성코드 방지 및 보안 업데이트 유지</li>
+                  <li><strong>물리적 조치:</strong> 개인정보가 포함될 수 있는 서류·저장매체의 시건장치 보관 및 비인가자 출입 통제</li>
+                </ul>
+              </article>
+
+              <article class="pv-article" id="pv-6">
+                <h3><span class="pv-art-tag">제6조</span>개인정보 자동 수집 장치의 설치·운영 및 거부에 관한 사항</h3>
+                <p>회사는 이용자 맞춤형 서비스 제공이나 행태정보 분석을 위한 자체 쿠키(cookie) 및 광고·추적 도구를 설치·운영하지 않습니다. 다만, 웹사이트 전송과 보안 유지를 위해 정적 웹 호스팅 서버 수준에서 IP 주소, 접속 일시, 요청 경로, 브라우저 정보 등 일반 접속 로그가 일시적으로 처리될 수 있으며, 회사는 이를 별도로 수집·분석하지 않습니다.</p>
+                <p>이용자는 웹 브라우저 설정을 통해 쿠키 저장을 거부하거나 삭제할 수 있습니다.</p>
+                <ul class="pv-list">
+                  <li><strong>크롬(Chrome):</strong> 오른쪽 위 ⋮ → 설정 → 개인정보 보호 및 보안 → 서드 파티 쿠키, 또는 새 시크릿 창</li>
+                  <li><strong>엣지(Edge):</strong> 오른쪽 위 ⋯ → 설정 → 개인 정보, 검색 및 서비스 → 쿠키, 또는 새 InPrivate 창</li>
+                  <li><strong>사파리(Safari):</strong> 설정 → 앱 → Safari → 고급 → 모든 쿠키 차단</li>
+                  <li><strong>삼성 인터넷:</strong> 하단 탭 아이콘 → 비밀 모드 켜기</li>
+                </ul>
+              </article>
+
+              <article class="pv-article" id="pv-7">
+                <h3><span class="pv-art-tag">제7조</span>정보주체와 법정대리인의 권리·의무 및 행사 방법</h3>
+                <ul class="pv-list">
+                  <li>정보주체는 회사에 대해 언제든지 개인정보 열람, 정정·삭제, 처리정지, 동의 철회 등을 요구할 수 있습니다. (14세 미만 아동의 경우 법정대리인이 행사)</li>
+                  <li>권리 행사는 「개인정보 보호법 시행령」 제41조제1항에 따라 서면, 전자우편(sodam@sodamenc.kr), FAX(0504-006-0451) 등을 통하여 하실 수 있으며, 회사는 지체 없이 조치하겠습니다.</li>
+                  <li>권리 행사는 법정대리인이나 위임을 받은 대리인을 통해서도 할 수 있으며, 이 경우 「개인정보 처리 방법에 관한 고시」 별지 제11호 서식의 위임장을 제출해야 합니다.</li>
+                  <li>개인정보 열람 및 처리정지 요구는 「개인정보 보호법」 제35조제4항 및 제37조제2항에 따라 제한될 수 있으며, 다른 법령에 수집 대상으로 명시된 정보는 삭제를 요구할 수 없습니다.</li>
+                  <li>회사는 권리 행사를 요구한 자가 본인이거나 정당한 대리인인지 확인하며, 청구받은 날부터 10일 이내에 회신합니다.</li>
+                </ul>
+                <div class="pv-table-wrap">
+                  <table class="pv-table">
+                    <tbody>
+                      <tr>
+                        <th scope="row">열람 등 청구 접수·처리</th>
+                        <td>소담이엔씨 주식회사 경영지원 · TEL 0505-099-0616 · FAX 0504-006-0451 · sodam@sodamenc.kr</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </article>
+
+              <article class="pv-article" id="pv-8">
+                <h3><span class="pv-art-tag">제8조</span>개인정보 보호책임자 및 담당 부서</h3>
+                <p>회사는 개인정보 처리에 관한 업무를 총괄해서 책임지고, 개인정보 처리와 관련한 정보주체의 불만 처리 및 피해 구제를 위하여 아래와 같이 개인정보 보호책임자를 지정하고 있습니다.</p>
+                <div class="pv-table-wrap">
+                  <table class="pv-table">
+                    <tbody>
+                      <tr><th scope="row">개인정보 보호책임자</th><td>류경숙 대표이사</td></tr>
+                      <tr><th scope="row">담당 부서</th><td>소담이엔씨 주식회사 경영지원</td></tr>
+                      <tr><th scope="row">연락처</th><td>TEL 0505-099-0616 &nbsp;|&nbsp; FAX 0504-006-0451 &nbsp;|&nbsp; 이메일 sodam@sodamenc.kr</td></tr>
+                      <tr><th scope="row">소재지</th><td>경기도 용인시 기흥구 보정로 115, 505-C39호 (보정동, 우영프라자)</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </article>
+
+              <article class="pv-article" id="pv-9">
+                <h3><span class="pv-art-tag">제9조</span>권익침해 구제 방법</h3>
+                <p>정보주체는 개인정보 침해로 인한 구제를 받기 위하여 아래 기관에 분쟁 해결이나 상담을 신청할 수 있습니다.</p>
+                <div class="pv-remedy-grid">
+                  <div class="pv-remedy-box">
+                    <strong>개인정보 분쟁조정위원회</strong>
+                    <span>(국번없이) 1833-6972<br />www.kopico.go.kr</span>
+                  </div>
+                  <div class="pv-remedy-box">
+                    <strong>개인정보침해 신고센터</strong>
+                    <span>(국번없이) 118<br />privacy.kisa.or.kr</span>
+                  </div>
+                  <div class="pv-remedy-box">
+                    <strong>경찰청 (사이버범죄 신고)</strong>
+                    <span>(국번없이) 182<br />ecrm.police.go.kr</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="pv-article" id="pv-10">
+                <h3><span class="pv-art-tag">제10조</span>개인정보 처리방침의 변경</h3>
+                <p>이 개인정보 처리방침은 <strong>2026년 12월 30일</strong>부터 적용됩니다.</p>
+                <p>법령·정책 변경 또는 서비스 개선에 따라 내용이 추가·삭제·수정되는 경우, 시행일 최소 7일 전부터 본 누리집을 통해 변경 사유와 변경 내용을 공지하고 이전 처리방침 변경 이력을 함께 제공하겠습니다.</p>
+                <div class="pv-table-wrap">
+                  <table class="pv-table">
+                    <thead>
+                      <tr>
+                        <th scope="col">구분</th>
+                        <th scope="col">시행일</th>
+                        <th scope="col">주요 내용</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">제정 · 전면 정비</th>
+                        <td>2026년 12월 30일</td>
+                        <td>개인정보보호위원회 작성지침 및 주요 개인정보 처리 표시(라벨링) 기준 반영</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </div>
     </main>
-
-    <footer class="bg-[#0F172A] text-slate-400 py-10">
-        <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 text-center text-sm">
-            <p>&copy; 2026 Sodamenc Co., Ltd. All rights reserved.</p>
+<footer class="sd-footer">
+      <div class="sd-container">
+        <div class="sd-footer-grid">
+          <div class="sd-footer-info">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;">
+              <img src="assets/img/icon-1-hdr.svg" class="brand-svg" alt="">
+              <div>
+                <div style="font-size:16px;font-weight:900;color:#ffffff;letter-spacing:-0.02em;">소담이엔씨 주식회사</div>
+                <div style="font-size:10.5px;font-weight:700;color:#38bdf8;letter-spacing:0.12em;">SODAM E&amp;C</div>
+              </div>
+            </div>
+            <p><strong>상호명:</strong> 소담이엔씨 주식회사 (Sodamenc Co., Ltd.) &nbsp;|&nbsp; <strong>대표자:</strong> 류경숙</p>
+            <p><strong>사업자등록번호:</strong> 735-87-03948</p>
+            <p><strong>소재지:</strong> 경기도 용인시 기흥구 보정로 115, 505-C39호 (보정동, 우영프라자)</p>
+            <p><strong>전화:</strong> 0505-099-0616 &nbsp;|&nbsp; <strong>FAX:</strong> 0504-006-0451 &nbsp;|&nbsp; <strong>이메일:</strong> sodam@sodamenc.kr</p>
+          </div>
+          <div class="sd-footer-links">
+            <h4>빠른 탐색</h4>
+            <div class="sd-footer-nav">
+              <a href="index.html">메인</a>
+              <a href="company.html">회사 소개 · 연혁</a>
+              <a href="solutions.html">솔루션</a>
+              <a href="business.html">주요 사업</a>
+              <button type="button" data-open-inquiry="일반 사업 · 도입 문의">문의하기</button>
+            </div>
+            <div style="margin-top:20px;">
+              <h4>공식 인증 요약</h4>
+              <p style="margin:0;font-size:12px;color:#64748b;line-height:1.6;">
+                여성기업 · 창업기업 · 소기업 확인 / SW사업자 신고 / 직접생산확인 6개 분야 / SW 저작권 등록(제C-2026-066184호)
+              </p>
+            </div>
+          </div>
         </div>
+        <div class="sd-footer-bottom">
+          <span>&copy; 2026 소담이엔씨 주식회사. All rights reserved.</span>
+          <div style="display:flex;gap:14px;align-items:center;">
+            <a href="privacy-policy.html" class="footer-privacy">개인정보처리방침</a>
+          </div>
+        </div>
+      </div>
     </footer>
+</div>
+<div class="modal-backdrop" id="inquiry-modal" role="dialog" aria-modal="true" aria-labelledby="inquiry-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div>
+          <span class="modal-context" id="inquiry-context">일반 사업 · 도입 문의</span>
+          <h3 id="inquiry-title">소담이엔씨 주식회사 문의하기</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="inquiry-modal" aria-label="닫기">&times;</button>
+      </div>
+      <p style="margin:0 0 14px;font-size:13.2px;color:#475569;line-height:1.6;">
+        본 홈페이지는 별도 서버 없이 운영되므로 개인정보를 저장하지 않습니다. 아래 이메일 또는 대표전화로 편하게 문의해 주세요.
+      </p>
+      <div class="contact-row">
+        <div>
+          <small>대표 이메일</small>
+          <strong id="copy-email-value">sodam@sodamenc.kr</strong>
+        </div>
+        <button type="button" class="btn btn-outline btn-sm" id="copy-email-btn">이메일 복사</button>
+      </div>
+      <div class="copy-feedback" id="copy-feedback" aria-live="polite"></div>
+      <div class="contact-row">
+        <div>
+          <small>대표전화</small>
+          <strong>0505-099-0616</strong>
+        </div>
+        <span style="font-size:11.5px;color:#64748b;font-weight:600;">평일 상담</span>
+      </div>
+      <div class="contact-row" style="margin-bottom:14px;">
+        <div>
+          <small>FAX</small>
+          <strong>0504-006-0451</strong>
+        </div>
+        <span style="font-size:11.5px;color:#64748b;font-weight:600;">문서 수신</span>
+      </div>
+      <div style="font-size:12px;color:#475569;font-weight:700;">문의 가능 항목</div>
+      <div class="modal-topics">
+        <span class="tag">공공·B2B SW 구축</span>
+        <span class="tag">솔루션 데모·소개서</span>
+        <span class="tag">감리 대응·보안약점 진단</span>
+        <span class="tag">ISMS-P · PIA 컨설팅</span>
+      </div>
+      <div class="modal-actions">
+        <a class="btn btn-navy" style="flex:1;" id="mailto-link" href="mailto:sodam@sodamenc.kr">메일 앱으로 보내기</a>
+        <button type="button" class="btn btn-outline" data-close-modal="inquiry-modal">닫기</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/site.js"></script>
 </body>
 </html>

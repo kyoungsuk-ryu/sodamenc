@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    
+    <linearGradient id="ico_ws_wsGlobe" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A90FF"/>
+      <stop offset="100%" stop-color="#00C2D1"/>
+    </linearGradient>
+    <linearGradient id="ico_ws_wsRadar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4AD98C" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#00C2D1" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="ico_ws_wsRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9B4DFF"/>
+      <stop offset="50%" stop-color="#00C2D1"/>
+      <stop offset="100%" stop-color="#4AD98C"/>
+    </linearGradient>
+
+  </defs>
+  <g>
+    
+    <circle cx="256" cy="256" r="140" fill="#0D294D" fill-opacity="0.72" stroke="url(#ico_ws_wsGlobe)" stroke-width="9"/>
+    <ellipse cx="256" cy="256" rx="70" ry="140" fill="none" stroke="#60C8FF" stroke-opacity="0.45" stroke-width="6"/>
+    <line x1="116" y1="256" x2="396" y2="256" stroke="#60C8FF" stroke-opacity="0.45" stroke-width="6"/>
+    <path d="M 136 186 C 186 208 326 208 376 186" fill="none" stroke="#60C8FF" stroke-opacity="0.38" stroke-width="5"/>
+    <path d="M 136 326 C 186 304 326 304 376 326" fill="none" stroke="#60C8FF" stroke-opacity="0.38" stroke-width="5"/>
+
+    <path d="M 256 256 L 256 116 A 140 140 0 0 1 392 222 Z" fill="url(#ico_ws_wsRadar)"/>
+    <line x1="256" y1="256" x2="386" y2="202" stroke="#4AD98C" stroke-width="8" stroke-linecap="round"/>
+
+    <path d="M 118 170 A 164 164 0 0 1 170 118" fill="none" stroke="url(#ico_ws_wsRing)" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 342 118 A 164 164 0 0 1 394 170" fill="none" stroke="url(#ico_ws_wsRing)" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 394 342 A 164 164 0 0 1 342 394" fill="none" stroke="url(#ico_ws_wsRing)" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 170 394 A 164 164 0 0 1 118 342" fill="none" stroke="url(#ico_ws_wsRing)" stroke-width="11" stroke-linecap="round"/>
+
+    <circle cx="332" cy="186" r="24" fill="#9B4DFF" fill-opacity="0.35"/>
+    <circle cx="332" cy="186" r="12" fill="#4AD98C" stroke="#FFFFFF" stroke-width="3.5"/>
+    <circle cx="256" cy="256" r="14" fill="#081C36" stroke="#E8FFF5" stroke-width="5"/>
+
+  </g>
+</svg>

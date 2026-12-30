@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    
+    <linearGradient id="ico_speed_speedArc" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9B4DFF"/>
+      <stop offset="40%" stop-color="#1A90FF"/>
+      <stop offset="75%" stop-color="#00C2D1"/>
+      <stop offset="100%" stop-color="#4AD98C"/>
+    </linearGradient>
+    <linearGradient id="ico_speed_speedNeedle" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8F8FF"/>
+      <stop offset="100%" stop-color="#4AD98C"/>
+    </linearGradient>
+
+  </defs>
+  <g>
+    
+    <path d="M 122 356 A 158 158 0 1 1 390 356" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="30" stroke-linecap="round"/>
+    <path d="M 122 356 A 158 158 0 1 1 398 206" fill="none" stroke="url(#ico_speed_speedArc)" stroke-width="30" stroke-linecap="round"/>
+    <circle cx="256" cy="276" r="118" fill="none" stroke="#60C8FF" stroke-opacity="0.24" stroke-width="4" stroke-dasharray="6 18"/>
+    <path d="M 244 266 L 366 172 L 268 286 Z" fill="url(#ico_speed_speedNeedle)"/>
+    <circle cx="256" cy="276" r="28" fill="#081C36" stroke="#00C2D1" stroke-width="8"/>
+    <circle cx="256" cy="276" r="10" fill="#E8FFF5"/>
+    <path d="M 170 374 L 214 374 L 230 344 L 254 402 L 274 358 L 292 374 L 342 374"
+          fill="none" stroke="#4AD98C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  </g>
+</svg>
